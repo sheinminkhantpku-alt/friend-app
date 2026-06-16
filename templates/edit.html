@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>編集画面</title>
+</head>
+
+<body>
+
+    <h1>編集画面</h1>
+
+    <form method="POST">
+        <p>名前：<input type="text" name="name" value="{{ data[1] }}"></p>
+        <p>MBTI：<input type="text" name="mbti" value="{{ data[2] }}"></p>
+        <p>紹介文：<input type="text" name="intro" value="{{ data[3] }}"></p>
+
+        <button type="submit">更新</button>
+    </form>
+
+    <p><a href="/detail/{{ data[0] }}">詳細へ戻る</a></p>
+
+</body>
+</html>

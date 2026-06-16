@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>一覧画面</title>
+</head>
+
+<body>
+
+    <h1>家族・友達一覧</h1>
+
+    <ul>
+        {% for item in data %}
+        <li>
+            名前：{{ item[1] }} /
+            <a href="/detail/{{ item[0] }}">詳細を見る</a>
+        </li>
+        {% endfor %}
+    </ul>
+
+    <p><a href="/">入力画面へ戻る</a></p>
+
+</body>
+</html>

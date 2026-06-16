@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>詳細画面</title>
+</head>
+
+<body>
+
+    <h1>家族・友達詳細</h1>
+
+    <ul>
+        <li>名前：{{ data[1] }}</li>
+        <li>MBTI：{{ data[2] }}</li>
+        <li>詳細：{{ data[3] }}</li>
+        <p><a href="/edit/{{data[0]}}">編集する</a></p>
+
+        <p><a href="/delete/{{ data[0] }}">削除する</a></p>
+    </ul>
+
+    <p><a href="/">入力画面へ戻る</a></p>
+
+</body>
+</html>
